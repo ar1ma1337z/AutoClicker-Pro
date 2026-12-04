@@ -35,7 +35,7 @@
 ## 🛠️ Сборка из исходного кода
 
 ```bash
-git clone https://github.com
+git clone https://github.com/ar1ma1337z/AutoClicker-Pro
 cd AutoClicker-Pro
 dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
 ```
