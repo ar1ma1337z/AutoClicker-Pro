@@ -9,9 +9,9 @@
 ![Windows](https://shields.io)
 ![License](https://shields.io)
 
+
 <br>
 
-<img src="screenshot.png" alt="AutoClicker Pro v2.0 Interface" width="370">
 
 </div>
 
