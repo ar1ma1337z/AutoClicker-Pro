@@ -4,13 +4,7 @@
 
 **Мощный и лёгкий автокликер для Windows с современным тёмным интерфейсом и защитой от обнаружения.**
 
-![C#](https://shields.io)
-![.NET](https://shields.io)
-![Windows](https://shields.io)
-![License](https://shields.io)
-
-
-<br>
+` ⚡ C# ` • ` 🟣 .NET 10 ` • ` 🪟 Windows 10/11 ` • ` 📄 MIT License `
 
 
 </div>
